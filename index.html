@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ASW Signature Design</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #020617, #0f172a);
+    color: white;
+}
+
+/* HERO */
+header {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)),
+                url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f');
+    background-size: cover;
+    background-position: center;
+}
+
+header h1 {
+    font-size: 50px;
+    letter-spacing: 3px;
+    animation: fadeIn 2s ease-in-out;
+}
+
+header p {
+    color: gold;
+    font-size: 20px;
+    margin-top: 10px;
+    animation: fadeIn 3s ease-in-out;
+}
+
+header button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: gold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* SECTIONS */
+section {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+/* SERVICES */
+.services {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    margin: 15px;
+    padding: 25px;
+    border-radius: 15px;
+    width: 250px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    background: rgba(255,255,255,0.1);
+}
+
+/* PORTFOLIO */
+.portfolio {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.portfolio img {
+    width: 250px;
+    margin: 15px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.portfolio img:hover {
+    transform: scale(1.1);
+}
+
+/* CONTACT */
+button {
+    padding: 12px 25px;
+    background: gold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    background: #020617;
+    padding: 20px;
+    text-align: center;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 32px;
+    }
+
+    .card, .portfolio img {
+        width: 90%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>ASW Signature Design</h1>
+    <p>Crafting Creativity with Precision</p>
+    <button onclick="scrollToSection()">Explore</button>
+</header>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>We create high-quality logos, branding, and digital designs that make your business stand out professionally.</p>
+</section>
+
+<section>
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="card">Logo Design</div>
+        <div class="card">Brand Identity</div>
+        <div class="card">Social Media Graphics</div>
+        <div class="card">Poster & Banner Design</div>
+    </div>
+</section>
+
+<section>
+    <h2>Our Work</h2>
+    <div class="portfolio">
+        <img src="https://via.placeholder.com/250">
+        <img src="https://via.placeholder.com/250">
+        <img src="https://via.placeholder.com/250">
+    </div>
+</section>
+
+<section>
+    <h2>Contact Us</h2>
+    <p>Email: s.aaronwills@gmail.com</p>
+    <p>Instagram: @aswsignaturedesign</p>
+    <button onclick="contact()">Get Your Design</button>
+</section>
+
+<footer>
+    <p>© 2026 ASW Signature Design | All Rights Reserved</p>
+</footer>
+
+<script>
+function scrollToSection() {
+    document.getElementById("about").scrollIntoView({ behavior: "smooth" });
+}
+
+function contact() {
+    window.location.href = "mailto:s.aaronwills@gmail.com";
+}
+</script>
+
+</body>
+</html>
